@@ -9,5 +9,4 @@ public class TableSiuuuuApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(TableSiuuuuApplication.class, args);
 	}
-
 }
